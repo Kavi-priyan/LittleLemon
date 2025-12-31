@@ -4,7 +4,6 @@ from rest_framework.generics import ListCreateAPIView, RetrieveUpdateAPIView, De
 from rest_framework import viewsets
 from .models import Booking,Menu 
 from .serializers import BookingSerializer,MenuItemSerializer
-
 class MenuItemsView(ListCreateAPIView):
     queryset = Menu.objects.all()
     serializer_class = MenuItemSerializer
