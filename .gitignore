@@ -1,4 +1,39 @@
-# .gitignore
+# Virtual environment / workspace
 workspace/
+venv/
+env/
+ENV/
+
+# Python bytecode
 *.pyc
 __pycache__/
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Secrets / Configs
+.env
+.env.* 
+config.json
+*.pem
+*.key
+*.crt
+
