@@ -27,6 +27,12 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
+REST_FRAMEWORK = {
+    'DEFAULT_AUTHENTICATION_CLASSES': [
+        'rest_framework.authentication.TokenAuthentication',
+        'rest_framework.authentication.SessionAuthentication',
+    ],
+}
 
 # Application definition
 
@@ -36,12 +42,18 @@ INSTALLED_APPS = [
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
+    'rest_framework.authtoken', 
     'django.contrib.staticfiles',
       'rest_framework',
       'restaurant',
        'djoser',
 
 ]
+
+DJOSER = {
+    "USER_ID_FIELD": "username",
+}
+
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
