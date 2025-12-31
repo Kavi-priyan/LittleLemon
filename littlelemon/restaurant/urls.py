@@ -9,6 +9,8 @@ router.register(r'tables', views.BookingViewSet)  # register the BookingViewSet
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('menu/', views.MenuItemsView.as_view()),
+    path('menu/<int:pk>', views.SingleMenuItemView.as_view()),
     path('api-token-auth/', obtain_auth_token),
     path('restaurant/booking/', include(router.urls)),  # include the router URLs
 ]
